@@ -12,7 +12,9 @@ a green~ and comfortable theme created by wj.
 
 Download the theme somewhere, like ~/.emacs.d/themes/
 
-`git clone https://github.com/WANGJ-miao/wj-olive-theme.git`
+``` bash
+git clone https://github.com/WANGJ-miao/wj-olive-theme.git
+```
 
 add the theme path in ~/.emacs.d/init.el
 
